@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdlinkcheck"
+version = "0.1.0"
+description = "A zero-dependency CLI that finds broken links in Markdown files"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Kai Jiang" }]
+requires-python = ">=3.9"
+keywords = ["markdown", "links", "checker", "cli"]
+
+[project.scripts]
+mdlinkcheck = "mdlinkcheck.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mdlinkcheck"]
